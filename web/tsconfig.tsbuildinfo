@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/store.ts","./src/types.ts","./src/components/artifactpanel.tsx","./src/components/mcpconfig.tsx","./src/components/promptbar.tsx","./src/components/traceview.tsx","./src/components/verdict.tsx"],"version":"5.9.3"}
